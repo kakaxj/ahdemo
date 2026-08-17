@@ -5691,4 +5691,21 @@ html.w-mod-js *[data-ix="footer-fade"] {
     width: 46%;
   }
 }
-
+@media screen and (max-width: 991px) {
+  .div-block-16,
+  .div-block-16b {
+    display: flex;
+    flex-direction: column;
+  }
+  .div-block-16 .nav-link,
+  .div-block-16 .nav_dropdown.w-dropdown,
+  .div-block-16b .nav-link,
+  .div-block-16b .nav_dropdown.w-dropdown {
+    width: 100%;
+  }
+  .nav_dropdown_list.w--open {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+  }
+}
